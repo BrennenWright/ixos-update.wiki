@@ -1,7 +1,7 @@
 Welcome to the ixos-update wiki!
 
 TODO:
-* Cleanup\customize the upload statusbar, consider building a new one to remove the dependancy
+* Cleanup\customize the upload statusbar, consider building a new one to remove the dependency
 
 
 Testing
