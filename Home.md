@@ -2,6 +2,7 @@ Welcome to the ixos-update wiki!
 
 TODO:
 * Cleanup\customize the upload statusbar, consider building a new one to remove the dependency
+* Add a simple multi-platform GUI to replace the command line tool interface
 
 
 Testing
